@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RecomendArte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+  <header>
+  <h1> RecomendArte</h1>
+
+  
+  <div class="usuario-bienvenida">
+    <span class="usuario"> Bienvenid@, <strong id="nombreUsuario"></strong></span>
+    <button class="logout-btn" onclick="cerrarSesion()">Cerrar sesión</button>
+  </div>
+
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#peliculas">Películas</a>
+    <a href="#series">Series</a>
+    <a href="#musica">Música</a>
+  </nav>
+</header>
+
+    <div class="buscador">
+      <input type="text" id="buscarInput" placeholder=" Busca una recomendación...">
+    </div>
+  </header>
+
+ 
+  <div class="cambio-color">
+   <button class="boton-fondo" onclick="cambiarFondo()">Cambiar fondo</button>
+  </div>
+
+
+ 
+ <section id="peliculas" class="seccion">
+  <h2>Películas Recomendadas</h2>
+  <div class="tarjetas">
+
+    <div class="tarjeta">
+      <img src="imagenes/pelicula1.jpg" alt="IT">
+      <h3>IT</h3>
+      <p>It cuenta la historia de un grupo de niños que enfrentan sus peores miedos cuando un ser maligno, que suele aparecer como el payaso Pennywise, aterroriza su pueblo. Años después, ya adultos, deben reunirse nuevamente para detenerlo. Es una historia de amistad, valentía y el poder de superar el miedo.</p>
+      <a href="https://www.youtube.com/watch?v=pxgsAXKzhSE" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/pelicula2.jpg" alt="Triunfos Robados">
+      <h3>Triunfos Robados</h3>
+      <p>Triunfos robados sigue a Torrance Shipman, la capitana de un equipo de porristas que descubre que las rutinas que la llevaron al éxito fueron robadas de otro grupo. Decidida a demostrar su verdadero talento, lucha por crear algo original y ganar con honestidad. Es una historia de superación, competencia y trabajo en equipo.</p>
+      <a href="https://www.youtube.com/watch?v=ogaV3UT8OeA" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/pelicula3.jpg" alt="Rápidos Y Furiosos 6">
+      <h3>Rápidos Y Furiosos 6</h3>
+      <p>Rápidos y Furiosos 6 reúne nuevamente a Dominic Toretto y su equipo, quienes son llamados por el agente Hobbs para detener a una peligrosa organización criminal liderada por Owen Shaw. A cambio, podrán limpiar sus antecedentes. Con espectaculares escenas de acción, persecuciones y lazos de familia, esta entrega muestra que la lealtad y el trabajo en equipo son más fuertes que la velocidad.</p>
+      <a href="https://www.youtube.com/watch?v=cXGSEfBcjAg" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/pelicula4.jpg" alt="Escuadron Suicida">
+      <h3>Escuadron Suicida</h3>
+      <p>Un grupo de peligrosos villanos es reclutado por el gobierno para realizar misiones secretas a cambio de reducir sus condenas. Con personalidades explosivas y un humor oscuro, deberán aprender a trabajar juntos.</p>
+      <a href="https://www.youtube.com/watch?v=TwaBdZT0vfk" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/pelicula5.jpg" alt="Jurassic World">
+      <h3>Jurassic World</h3>
+      <p>Años después de los eventos originales, el parque de dinosaurios abre sus puertas al público. Pero un nuevo experimento genético escapa, desatando el caos.</p>
+      <a href="https://www.youtube.com/watch?v=hv9eSCijf6E" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/pelicula6.jpg" alt="El Diablo Viste A La Moda">
+      <h3>El Diablo Viste A La Moda</h3>
+      <p>Andy Sachs consigue trabajo como asistente de la poderosa editora Miranda Priestly, y pronto descubre el duro mundo de la moda. Una historia sobre ambición, identidad y encontrar tu propio camino.</p>
+      <a href="https://www.youtube.com/watch?v=GJVRO3gc1f0" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/pelicula7.jpg" alt="A Dos Metros De Ti">
+      <h3>A Dos Metros De Ti</h3>
+      <p>Stella y Will son dos adolescentes con fibrosis quística que se enamoran, pero deben mantenerse a distancia para sobrevivir. Su historia muestra el poder del amor incluso en los límites de la vida.</p>
+      <a href="https://www.youtube.com/watch?v=vWhX8aTj5TI" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+    <div class="tarjeta">
+      <img scr="imagenes/pelicula8.jpg" alt="Spider-Man: No Way Home">
+      <h3>Spider-Man: No Way Home</h3>
+      <p>Peter Parker busca recuperar su vida secreta tras un hechizo que sale mal. Cuando se abren los portales del multiverso, aparecen villanos de otros mundos, y Peter debe enfrentarse a ellos para salvar a todos.</p>
+      <a href="https://www.youtube.com/watch?v=JfVOs4VSpmA" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/pelicula9.jpg" alt="Enola Holmes">
+      <h3>Enola Holmes</h3>
+      <p>Enola, la hermana menor de Sherlock Holmes, descubre su talento para resolver misterios mientras busca a su madre desaparecida. En su camino desafía las normas sociales y demuestra su gran inteligencia y valentía.</p>
+      <a href="https://www.youtube.com/watch?v=bxG9VN9RrVs" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/pelicula10.jpg" alt="A través de mi ventana">
+      <h3>A través de mi ventana</h3>
+      <p>Raquel ha estado enamorada en secreto de su vecino Ares desde hace años. Cuando sus caminos finalmente se cruzan, comienzan una intensa historia de amor llena de deseo, conflictos y crecimiento personal.</p>
+      <a href="https://www.youtube.com/watch?v=ibjAgqsgQzc" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+  </div>
+</section>
+
+
+  
+  <section id="series" class="seccion">
+  <h2>Series Recomendadas</h2>
+  <div class="tarjetas">
+
+    <div class="tarjeta">
+      <img src="imagenes/serie1.jpg" alt="Agente Nocturno">
+      <h3>Agente Nocturno</h3>
+      <p>El agente nocturno sigue a Peter Sutherland, un agente del FBI que trabaja en una línea de emergencia para espías. Una noche recibe una llamada que lo envuelve en una gran conspiración dentro del gobierno estadounidense. Lleno de suspenso, acción y giros inesperados, Peter debe descubrir en quién puede confiar para sobrevivir.</p>
+      <a href="https://www.youtube.com/watch?v=nncP3PwJgaM" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/serie2.jpg" alt="Élite">
+      <h3>Élite</h3>
+      <p>En un exclusivo colegio de España, tres jóvenes becados se enfrentan a los hijos de la élite. Pronto, los secretos, el amor y el misterio desencadenan un crimen que cambia sus vidas.</p>
+      <a href="https://www.youtube.com/watch?v=1T4P_ImXHcg" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/serie3.jpg" alt="La Casa De Papel">
+      <h3>La Casa De Papel</h3>
+      <p>Un grupo de criminales, liderados por “El Profesor”, lleva a cabo un ambicioso robo a la Fábrica Nacional de Moneda y Timbre. Cada episodio está lleno de tensión, ingenio y emoción.</p>
+      <a href="https://www.youtube.com/watch?v=3y-6iaveY6c" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/serie4.jpg" alt="The Vampire Diaries">
+      <h3>The Vampire Diaries</h3>
+      <p>Elena Gilbert se enamora de Stefan Salvatore, sin saber que es un vampiro. Con la llegada de su hermano Damon, comienza una historia de amor, peligro y fantasía.</p>
+      <a href="https://www.youtube.com/watch?v=caU300D1jN0" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/serie5.jpg" alt="Stranger Things">
+      <h3>Stranger Things</h3>
+      <p>En un pequeño pueblo, un niño desaparece misteriosamente, y sus amigos descubren fuerzas sobrenaturales y experimentos secretos del gobierno.</p>
+      <a href="https://www.youtube.com/watch?v=Wre1F5YyIlA" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/serie6.jpg" alt="Suits">
+      <h3>Suits</h3>
+      <p>Mike Ross, un joven con una mente brillante pero sin título de abogado, empieza a trabajar en un prestigioso bufete junto a Harvey Specter. Juntos enfrentan casos, secretos y grandes desafíos.</p>
+      <a href="https://www.youtube.com/watch?v=8pApNU09c_g" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/serie7.jpg" alt="You">
+      <h3>You</h3>
+      <p>Joe Goldberg parece un joven encantador, pero detrás de su sonrisa se esconde una obsesión peligrosa. Una historia de amor, manipulación y control que te mantendrá en tensión.</p>
+      <a href="https://www.youtube.com/watch?v=6YD0viMgZpg" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/serie8.jpg" alt="Merlina">
+      <h3>Merlina</h3>
+      <p>Merlina Addams llega a la Academia Nunca Más, donde intenta dominar sus poderes psíquicos y resolver un misterio que involucra a su familia.</p>
+      <a href="https://www.youtube.com/watch?v=I53DryQ0QJQ" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/serie9.jpg" alt="The 100">
+      <h3>The 100</h3>
+      <p>Cien jóvenes delincuentes son enviados desde una estación espacial a una Tierra destruida para ver si es habitable. Allí descubren que la supervivencia no es tan simple.</p>
+      <a href="https://www.youtube.com/watch?v=_edS1crSr2Q" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/serie10.jpg" alt="Gossip Girl">
+      <h3>Gossip Girl</h3>
+      <p>En Nueva York, los secretos de los jóvenes más ricos se revelan en un blog anónimo que causa escándalos, traiciones y amores prohibidos.</p>
+      <a href="https://www.youtube.com/watch?v=jPZYqDqhPSA" target="_blank" class="ver-trailer"> Ver trailer</a>
+    </div>
+
+  </div>
+</section>
+
+  <section id="musica" class="seccion">
+  <h2>Música Recomendada</h2>
+  <div class="tarjetas">
+
+    <div class="tarjeta">
+      <img src="imagenes/musica1.jpg" alt="Classy 101">
+      <h3>Classy 101</h3>
+      <a href="https://www.youtube.com/watch?v=cD5T1Y4b7wA&list=RDMM_PJvpq8uOZM&index=7" target="_blank" class="ver-trailer"> Escuchar</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/musica2.jpg" alt="Que Sensación Remix">
+      <h3>Que Sensación Remix</h3>
+      <a href="https://www.youtube.com/watch?v=z7Y1scppIV0&list=RDMM_PJvpq8uOZM&index=12" target="_blank" class="ver-trailer"> Escuchar</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/musica3.jpg" alt="Salseros">
+      <h3>Salseros</h3>
+      <a href="https://www.youtube.com/watch?v=ExWN_5Jt0Sc&list=RDMM_PJvpq8uOZM&index=16" target="_blank" class="ver-trailer"> Escuchar</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/musica4.jpg" alt="Perfect">
+      <h3>Perfect</h3>
+      <a href="https://www.youtube.com/watch?v=cNGjD0VG4R8&list=RDcNGjD0VG4R8&start_radio=1" target="_blank" class="ver-trailer"> Escuchar</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/musica5.jpg" alt="MONACO">
+      <h3>MONACO</h3>
+      <a href="https://www.youtube.com/watch?v=_PJvpq8uOZM&list=RD_PJvpq8uOZM&start_radio=1" target="_blank" class="ver-trailer"> Escuchar</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/musica6.jpg" alt="Tusa">
+      <h3>Tusa</h3>
+      <a href="https://www.youtube.com/watch?v=tbneQDc2H3I&list=RDtbneQDc2H3I&start_radio=1" target="_blank" class="ver-trailer"> Escuchar</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/musica7.jpg" alt="Placa Exotica">
+      <h3>Placa Exotica</h3>
+      <a href="https://www.youtube.com/watch?v=1KjjSVfcXIs&list=RD1KjjSVfcXIs&start_radio=1" target="_blank" class="ver-trailer"> Escuchar</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/musica8.jpg" alt="Pensando en ti">
+      <h3>Pensando en ti</h3>
+      <a href="https://www.youtube.com/watch?v=w3mGwbTvAXE&list=RDw3mGwbTvAXE&start_radio=1" target="_blank" class="ver-trailer"> Escuchar</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/musica9.jpg" alt="Un Día Después">
+      <h3>Un Día Después</h3>
+      <a href="https://www.youtube.com/watch?v=pb2d7D_WnP4&list=RDpb2d7D_WnP4&start_radio=1" target="_blank" class="ver-trailer"> Escuchar</a>
+    </div>
+
+    <div class="tarjeta">
+      <img src="imagenes/musica10.jpg" alt="LA PELICULA">
+      <h3>LA PELICULA</h3>
+      <a href="https://www.youtube.com/watch?v=ru5erGW5eA4&list=RDru5erGW5eA4&start_radio=1" target="_blank" class="ver-trailer"> Escuchar</a>
+    </div>
+
+  </div>
+</section>
+
+
+
+  <footer>
+    <p>© 2025 RecomendArte | Creado por Jiceth Palacios</p>
+  </footer>
+
+  <script>
+    
+    document.getElementById("nombreUsuario").innerText = localStorage.getItem("usuario");
+
+    
+    function cerrarSesion() {
+      localStorage.removeItem("usuario");
+      alert(" Sesión cerrada con éxito");
+      window.location.href = "login.html";
+    }
+
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>

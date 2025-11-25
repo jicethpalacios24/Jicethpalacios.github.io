@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar Sesión - RecomendArte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+  <div class="login-container">
+    <h2>Bienvenido a <span>RecomendArte</span></h2>
+    <input type="text" id="usuario" placeholder="Nombre de usuario">
+    <input type="password" id="password" placeholder="Contraseña">
+    <button onclick="iniciarSesion()">Iniciar Sesión</button>
+  </div>
+
+  <script>
+    function iniciarSesion() {
+      const usuario = document.getElementById("usuario").value;
+      const password = document.getElementById("password").value;
+
+      if (usuario && password) {
+        localStorage.setItem("usuario", usuario);
+        window.location.href = "index.html";
+      } else {
+        alert("Por favor, completa todos los campos.");
+      }
+    }
+  </script>
+</body>
+</html>
+
+
